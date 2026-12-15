@@ -366,11 +366,13 @@ def build_C(ratio):
     w, h = RATIOS[ratio]; segs = []
     p = TMP / f'c-{ratio}'; p.mkdir(exist_ok=True)
     segs.append(scene(p, 's1', HOME / 'ad-c-house.jpg', ['Permit-ready drawings', 'from 5', 'business days'], 5.0, w, h))
-    segs.append(scene(p, 's2', HOME / 'ad-c-review.jpg', ['Architecture, structural,', 'MEP and Title 24.', 'One contract.'], 5.0, w, h, pos='bottom'))
+    # D23 (2026-12-15): structural plans and calculations, not "structural" (an engineer's stamp is owner-paid);
+    # "One contract" and "Fixed fee" dropped (claims cl-09, cl-13); "remodels" dropped (no small jobs, cl-18).
+    segs.append(scene(p, 's2', HOME / 'ad-c-review.jpg', ['Architecture, structural', 'plans and calculations,', 'MEP and Title 24.'], 5.0, w, h, pos='bottom'))
     segs.append(scene(p, 's3', HOME / 'ad-c-stamp.jpg', ['Stamped by a California', 'licensed architect.'], 4.0, w, h))
-    save(card_text(w, h, 'Months to a permit is normal. It should not be.', sub='ADUs, remodels, new homes and duplexes across California. Fixed fee, quoted before you pay.', cta='See if you qualify', url=R3_URL, bg=FOREST), p / 'c4.png')
+    save(card_text(w, h, 'Months to a permit is normal. It should not be.', sub='ADUs, large additions and new homes across California. Fees follow local market rates.', cta='See if you qualify', url=R3_URL, bg=FOREST), p / 'c4.png')
     seg_from_png(p / 'c4.png', 3.0, p / 's4.mp4', w, h); segs.append(p / 's4.mp4')
-    concat(segs, OUT3 / f'C-house-{ratio}.mp4')
+    concat(segs, OUT3 / f'C4-house-{ratio}.mp4')
 
 
 def photo_band(img, path, frac):
@@ -451,12 +453,13 @@ def build_G(ratio):
 
 def build_H(ratio):
     """Ad H: room for family, inside the walls you already have. Interior ADU conversion."""
-    round4(ratio, 'H-family', [
+    # D23 (2026-12-15): "structural plans and calculations"; output renamed H3 so the live H2 files stay as they ran.
+    round4(ratio, 'H3-family', [
         (HOME / 'ad-h-family.jpg', ['Room for', 'family.'], 4.0, 'top'),
         (HOME / 'ad-h-basement.jpg', ['Inside the walls', 'you already have.'], 5.0, 'top'),
         (HOME / 'ad-c-stamp.jpg', ['Permit-ready from', '5 business days.'], 4.0, 'top'),
     ], 'An interior ADU, permit-ready.',
-        'Conversions inside your existing walls across California. Structural, MEP and Title 24 included. ' + R4_FEES)
+        'Conversions inside your existing walls across California. Structural plans and calculations, MEP and Title 24 included. ' + R4_FEES)
 
 
 def build_R(ratio):
