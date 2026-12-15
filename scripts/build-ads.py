@@ -537,7 +537,7 @@ def build_F2(ratio):
     x0, y0, x1, y1 = safe(w, h)
     tall = h > w * 1.4
     lines = ['Stamped by a California licensed architect.',
-             'Structural, MEP and Title 24 in one set.',
+             'Structural plans and calculations, MEP and Title 24 in one set.',
              'We know the City and County rebuild paths.']
     sq = h < w * 1.1
     hs, bs, ns = int(w * (0.10 if tall else 0.072 if sq else 0.088)), int(w * (0.04 if not sq else 0.036)), int(w * (0.032 if not sq else 0.029))
