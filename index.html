@@ -18,8 +18,8 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Permit sets in days, not months. Velocity Studio, California.</title>
-  <meta name="description" content="Stamped, permit-ready drawing sets for ADUs, remodels, new homes, duplexes, and small multifamily anywhere in California. Ready to submit from 5 business days: ADUs from $6K, homes from $13K, fourplexes quoted in writing. Fees follow local market rates." />
+  <title>Faster than most architects. More complete than a drafter. Velocity Studio, California.</title>
+  <meta name="description" content="A California architecture firm that designs your project, prepares the structural, MEP, and Title 24 documents, and answers the city during plan check. ADUs, additions, new homes, and small multifamily. Ready to submit from 5 business days: ADUs from $6K, homes from $13K, fourplexes quoted in writing. Fees follow local market rates." />
   <link rel="canonical" href="https://velocitystud.io/" />
   <meta name="facebook-domain-verification" content="5hs64bmxb8djrx764110p5zv5598g4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -535,6 +535,42 @@
     .sec-dark .faq summary { color: #fff; }
     .sec-dark .faq summary::after { color: var(--teal-lt); }
     .sec-dark .faq details p { color: rgba(255,255,255,.82); }
+    /* ─── POSITIONING PAGE (2026-12) ─────────────────────────── */
+    .pos-title { font-size: clamp(2.1rem, 4.6vw, 3.4rem); white-space: normal !important; }
+    .pos-title em { display: block; }
+    .hero .pos-sub { font-size: clamp(1.05rem, 2.4vw, 1.18rem); color: rgba(255,255,255,.86); margin-bottom: 16px; max-width: 480px; }
+    .pos-price { font-size: 1.08rem; font-weight: 700; line-height: 1.45; color: var(--gold-lt); margin-bottom: 22px; max-width: 480px; }
+    .glance { background: var(--card); border-bottom: 1px solid var(--border); padding: 26px 0 22px; }
+    .glance-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 32px; list-style: none; }
+    .glance-row li { display: grid; gap: 2px; border-left: 3px solid var(--teal); padding-left: 14px; }
+    .glance-row b { font-size: .95rem; }
+    .gl-price { font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+    .gl-days { font-size: .92rem; color: var(--muted); }
+    .glance-note { margin-top: 16px; font-size: .92rem; color: var(--muted); }
+    .glance-note a, .hn-foot a { color: var(--teal-dk); font-weight: 700; text-decoration: underline; }
+    .ch-cols { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 16px; align-items: stretch; }
+    .ch-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 24px 22px; }
+    .ch-card h3 { font-size: 1.22rem; font-weight: 800; letter-spacing: -.015em; line-height: 1.25; }
+    .ch-sum { color: var(--muted); font-size: 1rem; line-height: 1.45; margin: 6px 0 16px; }
+    .ch-card ul { display: grid; gap: 11px; list-style: none; }
+    .ch-card li { position: relative; padding-left: 24px; font-size: .98rem; line-height: 1.5; }
+    .ch-card li::before { content: '\2013'; position: absolute; left: 4px; font-weight: 800; color: #B5473A; }
+    .ch-card.us { background: #162F26; border-color: #162F26; color: #fff; }
+    .ch-card.us .ch-sum { color: rgba(255,255,255,.8); }
+    .ch-card.us li::before { content: '\2713'; left: 0; color: var(--teal-lt); }
+    .hn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; list-style: none; }
+    .hn-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; }
+    .hn-card h3 { display: flex; align-items: center; gap: 10px; font-size: 1.1rem; font-weight: 800; letter-spacing: -.01em; margin-bottom: 12px; }
+    .hn-card h3 span { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--dark); color: #fff; font-size: .88rem; display: flex; align-items: center; justify-content: center; }
+    .hn-card ul { display: grid; gap: 8px; list-style: none; }
+    .hn-card ul li, .hn-key span { position: relative; padding-left: 24px; font-size: .96rem; line-height: 1.45; }
+    .hn-card ul li::before, .hn-key .k-in::before { content: '\2713'; position: absolute; left: 0; font-weight: 800; color: var(--teal); }
+    .hn-card ul li.ex::before, .hn-key .k-ex::before { content: '+'; position: absolute; left: 3px; font-weight: 800; color: #8A5F10; }
+    .hn-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 26px; }
+    .hn-foot { margin: 20px 0 6px; font-size: .98rem; line-height: 1.55; color: var(--muted); max-width: 820px; }
+    .hn-foot b { color: var(--dark); }
+    @media (max-width: 960px) { .hn { grid-template-columns: 1fr 1fr; } .ch-cols { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) { .hn { grid-template-columns: 1fr; } .hn-key { justify-content: flex-start; } .glance-row { grid-template-columns: 1fr; gap: 14px; } }
   </style>
 
   <!-- Meta Pixel -->
@@ -569,9 +605,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="nav-logo-text" style="display:none">Velocity <span>Studio</span></span>
       </a>
       <div class="nav-links">
-        <a href="#what">What we are</a>
+        <a href="#why">Why us</a>
+        <a href="#set">What we handle</a>
         <a href="#pricing">Price and speed</a>
-        <a href="#set">What is included</a>
         <a href="#how">How it works</a>
         <a href="#answers">Answers</a>
       </div>
@@ -583,19 +619,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ══════════════════════════════════════ 1. HERO: what is this ══ -->
 <section class="hero">
   <div class="container">
-    <h1 class="hero-title">Permit sets in <em>days, not months.</em></h1>
+    <h1 class="hero-title pos-title">Faster than most architects. <em>More complete than a drafter.</em></h1>
     <div class="hero-grid">
       <div>
-        <div class="vspec" aria-label="Project range, smallest to largest">
-          <div class="vspec-bar" aria-hidden="true"></div>
-          <ol class="vspec-stops">
-            <li class="vs-top"><b>8,000 sq ft fourplex</b><span>From 15 business days · $26K to $41K</span></li>
-            <li class="vs-mid"><b>4,000 sq ft house</b><span>From 10 business days · $17K to $27K</span></li>
-            <li class="vs-bot"><b>500 sq ft ADU</b><span>From 5 business days · $6K to $8K</span></li>
-          </ol>
-        </div>
-        <p class="spec-cap">Everything in between, priced by size and location: ADUs, remodels and additions, new homes, duplexes, and small multifamily.</p>
-        <p class="hero-sub">Stamped by a California licensed architect. Structural, MEP, and Title 24 included.</p>
+        <p class="hero-sub pos-sub">Velocity Studio is a California architecture firm. We design your project, prepare the structural plans and calculations, MEP, and Title 24 with it, and answer the city during plan check.</p>
+        <p class="pos-price">Permit sets from $6K, ready to submit from 5 business days after we start.</p>
         <a href="#qualify" class="btn btn-teal btn-lg">Get your price and permit path <span class="arr">→</span></a>
         <p class="hero-micro">A short form, then a personal email with your exact price and path to permit.</p>
         <p class="hero-micro" style="margin-top:6px">We design and permit. We do not build, but we can connect you with builders in your area.</p>
@@ -635,42 +663,59 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <div class="divider"></div>
 
-<!-- ══════════════════════════════════════ 2. PAIN ══ -->
+<!-- ══════════════════════════════════════ 1b. PRICE AND TIME AT A GLANCE ══ -->
+<section class="glance" aria-label="Price and time at a glance">
+  <div class="container">
+    <ul class="glance-row">
+      <li><b>500 sq ft ADU</b><span class="gl-price">$6K to $8K</span><span class="gl-days">from 5 business days</span></li>
+      <li><b>4,000 sq ft house</b><span class="gl-price">$17K to $27K</span><span class="gl-days">from 10 business days</span></li>
+      <li><b>8,000 sq ft fourplex</b><span class="gl-price">$26K to $41K</span><span class="gl-days">from 15 business days</span></li>
+    </ul>
+    <p class="glance-note">Fees follow local market rates. <a href="#pricing">See every size and price</a></p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ 2. THE CHOICE ══ -->
 <section class="sec sec-white" id="why">
   <div class="container">
-    <div class="split">
-      <figure class="split-img kb">
-        <video class="clip" src="images/home/pain-desk.mp4" poster="images/home/pain-desk.jpg" muted loop playsinline preload="none" aria-label="A homeowner waits across the desk while an architect slowly draws a floor plan in CAD"></video>
-      </figure>
-      <div class="split-text">
-        <span class="eyebrow eyebrow-red">Permits are usually painful</span>
-        <h2>Most architects deliver permit sets 3-5x slower than they should.</h2>
-        <p class="lead">Their tools are old, their teams are thin, their process is loose, there is no urgency, and your project shares a queue with a dozen others that stop and start.</p>
-        <p class="lead" style="margin-bottom:0">What that costs depends on who you are.</p>
-      </div>
+    <div class="sec-hd">
+      <span class="eyebrow">The choice you have today</span>
+      <h2>You should not have to choose between slow and incomplete.</h2>
+      <p>Most owners get two kinds of quotes for permit drawings. Each one leaves you with a problem.</p>
     </div>
-    <div class="pain-cards">
-      <div class="pain-card">
-        <span class="pain-who">If it is your home</span>
-        <ul class="bullets bullets-red">
-          <li><b>Time.</b> You wait days for each reply, weeks for each round of drawings, and months for a permit set.</li>
-          <li><b>Money.</b> Architecture, engineering, and energy work are billed separately, revisions add up, and if you are carrying a loan on the property, every extra month costs you money.</li>
-          <li><b>Your sanity.</b> Most architects are unresponsive and manage projects poorly, so the ball ends up in your court and you spend the project chasing them for the next step.</li>
+    <div class="ch-cols">
+      <div class="ch-card">
+        <h3>A traditional architect</h3>
+        <p class="ch-sum">Full service, on a slow schedule.</p>
+        <ul>
+          <li>You can wait weeks for each round of drawings and months for a permit set.</li>
+          <li>Engineering and energy work are often separate firms with separate bills.</li>
+          <li>Your project shares a queue with many others, so you end up chasing the next step.</li>
         </ul>
       </div>
-      <div class="pain-card">
-        <span class="pain-who">If you build or develop</span>
-        <ul class="bullets bullets-red">
-          <li><b>Carry.</b> Every month between closing and permit is a loan payment, taxes, and insurance on land that earns nothing. On a duplex or a fourplex that is thousands of dollars a month, and the bigger the project, the more each week of waiting costs.</li>
-          <li><b>Crews.</b> Your framer and your subs cannot hold a start date for a permit that keeps slipping. Lose the slot and you wait for the next one, and the next one is behind someone else's job.</li>
-          <li><b>Your next project.</b> You cannot buy the next lot or quote the next client while your capital and your attention are stuck in this one. Permit speed is how often you get to go again.</li>
+      <div class="ch-card">
+        <h3>A drafting service</h3>
+        <p class="ch-sum">A low price, and the job usually stops at the drawings.</p>
+        <ul>
+          <li>You get floor plans, elevations, and sections of the design you bring.</li>
+          <li>Engineering, energy reports, and city approvals may be yours to find and manage.</li>
+          <li>Some answer the city&#8217;s comments. Ask what the price covers and who does the rest.</li>
+        </ul>
+      </div>
+      <div class="ch-card us">
+        <h3>Velocity Studio</h3>
+        <p class="ch-sum">An architecture firm that runs on a repeatable process.</p>
+        <ul>
+          <li>Design, structural plans and calculations, MEP, and Title 24 come from one team.</li>
+          <li>A California licensed architect reviews and stamps every set.</li>
+          <li>Your set is ready to submit from 5 business days after we start, and we answer the city&#8217;s comments.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════ 2b. WHAT VELOCITY STUDIO IS ══ -->
+<!-- ══════════════════════════════════════ 3. HOW WE DO BOTH ══ -->
 <section class="sec" id="what">
   <div class="container">
     <div class="split split-flip">
@@ -681,15 +726,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="bubble b3">Done. Locking it now.</div>
       </figure>
       <div class="split-text">
-        <span class="eyebrow">What Velocity Studio is</span>
-        <h2>Not us. Velocity Studio is obsessed with efficiency and time-to-delivery.</h2>
-        <p class="lead">The layout has to change with your program and your site. Everything else is already in our library, so nothing on your project is drawn from scratch twice.</p>
+        <span class="eyebrow">How we do both</span>
+        <h2>We design your layout for you. The rest starts from work we have already done.</h2>
+        <p class="lead">Your layout has to fit your life and your lot, so we design it with you. The parts that repeat from project to project come from our library.</p>
         <ul class="bullets">
-          <li><b>A kit of parts, not a blank sheet.</b> Walls, roofs, stairs, kitchens, baths, details, and structure are drawn and engineered once, then fitted to your layout. Custom design still happens; it just does not start over.</li>
-          <li><b>One architect, one project, a tight queue.</b> We only take jobs we can run without interruption, so your production architect works on your project alone and delivers on the day we promised.</li>
-          <li><b>AI on the regulations.</b> Zoning, setbacks, fire zones, and your city's requirements come back in hours, before you pay us anything.</li>
-          <li><b>One 3D model drives every sheet.</b> A change to the layout flows to plans, elevations, sections, structural, and MEP at once.</li>
-          <li><b>A production team that never sleeps.</b> Drafting runs around the clock on a global team, under a California licensed architect who reviews and stamps every set.</li>
+          <li><b>A kit of parts.</b> Walls, roofs, stairs, kitchens, baths, and structure are drawn once, then fitted to your layout.</li>
+          <li><b>One 3D model.</b> A change to the layout carries through to the plans, elevations, sections, structural, and MEP sheets.</li>
+          <li><b>One architect on your project.</b> Your production architect works on your project alone until the set is out the door.</li>
+          <li><b>Rules checked first.</b> We check zoning, setbacks, fire zones, and your city's requirements before you pay us anything.</li>
         </ul>
       </div>
     </div>
@@ -699,11 +743,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div>
         <div class="bio-name">Richman Neumann, AIA, LEED AP</div>
         <div class="bio-title">Licensed architect, California. Founder of Velocity Studio.</div>
-        <p class="bio-line">I review and stamp every set. One production architect works on your project, and only yours, and emails you every business day until it is out the door. A California licensed structural engineer stamps the structural sheets when your city requires it.</p>
+        <p class="bio-line">I review and stamp every set. One production architect works on your project, and only yours, and emails you every business day until it is out the door.</p>
         <details class="more">
           <summary>Where we have drawn</summary>
           <div class="more-body">
-            <p>Drawing for permit in California since 2025, from a 1,800 sq ft fire rebuild in the Palisades to a six-story mixed-use building in Los Altos. Plan sets accepted in <span class="ph">[PLACEHOLDER: City, City, City, City]</span>.</p>
+            <p>Drawing for permit in California since 2025, from a 1,800 sq ft fire rebuild in the Palisades to a six-story mixed-use building in Los Altos.</p>
           </div>
         </details>
       </div>
@@ -711,12 +755,86 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════ 3. PRICE AND SPEED ══ -->
+<!-- ══════════════════════════════════════ 4. EVERYTHING WE HANDLE ══ -->
+<section class="sec sec-white" id="set">
+  <div class="container">
+    <div class="sec-hd">
+      <span class="eyebrow">Everything we handle</span>
+      <h2>One team, from your first site report to the city&#8217;s last comment.</h2>
+      <p class="hn-key"><span class="k-in">Included in your permit set</span><span class="k-ex">Only if your project needs it, quoted before we start</span></p>
+    </div>
+    <ol class="hn">
+      <li class="hn-card">
+        <h3><span>1</span>Site reports</h3>
+        <ul>
+          <li>We tell you which reports your lot needs: a survey, a soils report, or an arborist report</li>
+          <li>We ask local firms for quotes, and you pick and pay the firm</li>
+        </ul>
+      </li>
+      <li class="hn-card">
+        <h3><span>2</span>Design</h3>
+        <ul>
+          <li>A layout designed with you, for your lot</li>
+          <li>Site plan, floor plans, and roof plan</li>
+          <li>Elevations and building sections</li>
+          <li>Door, window, and finish schedules</li>
+        </ul>
+      </li>
+      <li class="hn-card">
+        <h3><span>3</span>Engineering</h3>
+        <ul>
+          <li>Structural plans, details, and calculations</li>
+          <li>Mechanical, electrical, and plumbing plans</li>
+          <li>On-site grading and drainage plan, unless your city requires a civil engineer</li>
+        </ul>
+      </li>
+      <li class="hn-card">
+        <h3><span>4</span>California code</h3>
+        <ul>
+          <li>Title 24 energy report</li>
+          <li>CALGreen checklist</li>
+          <li>Wildfire construction requirements (WUI), if you are in a fire zone</li>
+        </ul>
+      </li>
+      <li class="hn-card hn-q">
+        <h3><span>5</span>Approvals and hearings</h3>
+        <ul>
+          <li class="ex">Design review, historic review, and conditional use permits</li>
+          <li class="ex">Coastal, hillside, and HOA approvals</li>
+          <li class="ex">Approvals that are decided at a public hearing</li>
+        </ul>
+      </li>
+      <li class="hn-card">
+        <h3><span>6</span>Your permit</h3>
+        <ul>
+          <li>California licensed architect&#8217;s stamp on every set</li>
+          <li>Answers to the city&#8217;s plan check comments</li>
+          <li class="ex">We file the application and manage the city portal, $2K to $3K</li>
+        </ul>
+      </li>
+    </ol>
+    <p class="hn-foot"><b>You pay others directly for</b> city and utility fees, and for outside work your lot or city requires, such as a survey, a soils report, fire sprinkler design, or a separate structural engineer&#8217;s stamp.</p>
+    <details class="more">
+      <summary>What outside work usually costs</summary>
+      <div class="more-body">
+        <ul>
+          <li>Boundary or topographic survey: usually $2K to $4K. A sloped lot needs one before we start.</li>
+          <li>Soils report: rare for an ADU; required on some hillside lots.</li>
+          <li>Fire sprinkler design: a deferred submittal by the installer.</li>
+          <li>Utility will-serve letters, city plan check, impact, and school fees: paid to the city and utilities.</li>
+          <li>Stock plan license, if you bring a plan from a plan website.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ 5. PRICE AND SPEED ══ -->
 <section class="sec sec-forest" id="pricing">
   <div class="container">
     <div class="sec-hd">
       <span class="eyebrow">Price and speed</span>
-      <h2>Fixed-fee permits from $6K, ready to submit from 5 business days.</h2>
+      <h2>Permit sets from $6K, ready to submit from 5 business days.</h2>
       <p>ADUs to 4,000 sq ft homes are priced by size and location, below. Fees follow local market rates. Enter your address in the <a href="#qualify" style="text-decoration:underline">form below</a> and your free rundown gives the fee for your property. Duplexes to fourplexes and larger homes are quoted in writing. Business days, counted from the day we start. Larger projects take longer. 20% deposit to start, 60% when we deliver the permit set, and 20% when you get your permit.</p>
     </div>
     <div class="groups">
@@ -764,62 +882,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════ 4. WHAT IS INCLUDED ══ -->
-<section class="sec sec-white" id="set">
-  <div class="container">
-    <div class="sec-hd">
-      <span class="eyebrow">What is included</span>
-      <h2>What&#8217;s included in the Velocity Studio Permit Package:</h2>
-    </div>
-    <div class="paper">
-      <div class="paper-head">
-        <span class="paper-title">Sheet index</span>
-        <span class="paper-meta">Permit set · California · stamped</span>
-      </div>
-      <ol class="index">
-        <li><i>G</i><span>Cover sheet, general notes, code summary</span></li>
-        <li><i>C</i><span>Site plan, grading and drainage plan</span></li>
-        <li><i>A</i><span>Floor plans and roof plan</span></li>
-        <li><i>A</i><span>Exterior elevations and building sections</span></li>
-        <li><i>A</i><span>Door, window, and finish schedules</span></li>
-        <li><i>S</i><span>Structural plans, details, and calculations</span></li>
-        <li><i>P</i><span>Plumbing plan</span></li>
-        <li><i>E</i><span>Electrical plan</span></li>
-        <li><i>M</i><span>Mechanical plan</span></li>
-        <li><i>T24</i><span>Title 24 energy report and CALGreen checklist</span></li>
-      </ol>
-      <div class="paper-foot">
-        <div class="stamp-line"><span class="seal">✓</span> Architect's stamp on every set; structural engineer's stamp when the city requires it.</div>
-        <div class="stamp-line"><span class="seal">✓</span> Plan check responses until the permit issues. Portal-ready PDF.</div>
-      </div>
-      <aside class="note">
-        <b>You provide</b>
-        <ul>
-          <li>Boundary or topographic survey</li>
-          <li>Soils report</li>
-          <li>Fire sprinkler design, by the installer</li>
-          <li>Utility will-serve letters</li>
-          <li>City plan check and impact fees</li>
-        </ul>
-        <small>Only if your lot or city asks for them. We tell you in our first email which ones you need, and we can ask local surveyors and engineers for quotes right away.</small>
-      </aside>
-    </div>
-    <details class="more">
-      <summary>What those usually cost</summary>
-      <div class="more-body">
-        <ul>
-          <li>Boundary or topographic survey: usually $2K to $4K. A sloped lot needs one before we start.</li>
-          <li>Soils report: rare for an ADU; required on some hillside lots.</li>
-          <li>Fire sprinkler design: a deferred submittal by the installer.</li>
-          <li>Utility will-serve letters, city plan check, impact, and school fees: paid to the city and utilities.</li>
-          <li>Stock plan license, if you bring a plan from a plan website.</li>
-        </ul>
-      </div>
-    </details>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════ 5. HOW IT WORKS ══ -->
+<!-- ══════════════════════════════════════ 6. HOW IT WORKS ══ -->
 <section class="sec" id="how">
   <div class="container">
     <div class="sec-hd">
@@ -865,7 +928,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul>
           <li>Walk the outside and take about 8 photos with the free Hover app. It produces exterior dimensions. (<a href="https://help.hover.to/en/articles/9185612-taking-exterior-photos" target="_blank" rel="noopener">Hover exterior guide</a>)</li>
           <li>Scan each room with the Hover app on an iPhone or iPad (a Pro model with LiDAR works best). It produces the interior. (<a href="https://help.hover.to/en/articles/7061443-hover-for-interiors" target="_blank" rel="noopener">Hover interior guide</a>)</li>
-          <li>Record a 5-minute walkthrough video naming each room. <span class="ph">[PLACEHOLDER: link to the 2-minute how-to video]</span></li>
+          <li>Record a 5-minute walkthrough video naming each room.</li>
         </ul>
         <h4>Bringing a plan</h4>
         <p>Anything works: a plan you bought, a house you walked through, a sketch. If it is from a plan website, buy the CAD or PDF license so we can legally trace it.</p>
@@ -876,7 +939,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════ 6. STALLED PERMITS ══ -->
+<!-- ══════════════════════════════════════ 7. STALLED PERMITS ══ -->
 <section class="sec sec-white" id="stalled">
   <div class="container narrow">
     <div class="sec-hd">
@@ -889,7 +952,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════ 7. ANSWERS ══ -->
+<!-- ══════════════════════════════════════ 8. ANSWERS ══ -->
 <section class="sec sec-dark" id="answers">
   <div class="container narrow">
     <div class="sec-hd">
@@ -897,6 +960,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>What people ask before they start.</h2>
     </div>
     <div class="faq">
+      <details>
+        <summary>Are you an architect or a drafting service?</summary>
+        <p>We are a California architecture firm. A licensed architect reviews and stamps every set, and we prepare the structural plans and calculations, MEP, and Title 24 with it. If you only need a floor plan drawn, a drafting service will cost less.</p>
+      </details>
       <details>
         <summary>Does the timeline include the city's review?</summary>
         <p>No. You get a submittable set from 5 business days after we start, and larger projects take longer. The city then has up to 60 days on an ADU. We answer their comments within 3 business days until the permit issues, at no extra cost.</p>
@@ -937,7 +1004,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════ 8. GET YOUR RUNDOWN ══ -->
+<!-- ══════════════════════════════════════ 9. GET YOUR RUNDOWN ══ -->
 <section class="sec sec-forest" id="qualify">
   <div class="container">
     <div class="q-grid">
