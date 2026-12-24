@@ -548,11 +548,13 @@
     .price-note { text-align: center; margin: 22px auto 0; font-size: .95rem; color: rgba(255,255,255,.7); }
     .price-note a { text-decoration: underline; }
     .glance { background: var(--card); border-bottom: 1px solid var(--border); padding: 26px 0 22px; }
-    .glance-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 32px; list-style: none; }
-    .glance-row li { display: grid; gap: 2px; border-left: 3px solid var(--teal); padding-left: 14px; }
+    .glance-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 32px; list-style: none; }
+    .glance-row li { display: grid; align-content: start; gap: 2px; border-left: 3px solid var(--teal); padding-left: 14px; }
     .glance-row b { font-size: .95rem; }
     .gl-price { font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
     .gl-days { font-size: .92rem; color: var(--muted); }
+    @media (max-width: 900px) { .glance .glance-row { grid-template-columns: 1fr 1fr; gap: 20px 14px; } }
+    @media (max-width: 420px) { .glance .glance-row li { padding-left: 10px; } .glance .gl-price { font-size: 1.15rem; } }
     .glance-note { margin-top: 16px; font-size: .92rem; color: var(--muted); }
     .glance-note a, .hn-foot a { color: var(--teal-dk); font-weight: 700; text-decoration: underline; }
     .ch-cols { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 16px; align-items: stretch; }
@@ -629,7 +631,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1 class="hero-title pos-title"><span>Permit-ready</span> plans in <em>days, not months.</em></h1>
     <div class="hero-grid">
       <div>
-        <p class="hero-sub pos-sub">Get your whole project designed, engineered, and stamped by one team. More complete than a drafter. Faster and cheaper than most architects.</p>
+        <p class="hero-sub pos-sub">Get your whole project designed, engineered, and stamped by one team. More complete than a drafter. Better value than a traditional architect.</p>
         <a href="#qualify" class="btn btn-teal btn-lg">Get your price <span class="arr">→</span></a>
         <p class="hero-micro">Free, by email. No call required.</p>
       </div>
@@ -673,6 +675,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="container">
     <ul class="glance-row">
       <li><b>500 sq ft ADU</b><span class="gl-price">$6K to $8K</span><span class="gl-days">from 5 business days</span></li>
+      <li><b>Large addition</b><span class="gl-price">$11K to $17K</span><span class="gl-days">from 9 business days</span></li>
       <li><b>4,000 sq ft house</b><span class="gl-price">$17K to $27K</span><span class="gl-days">from 10 business days</span></li>
       <li><b>8,000 sq ft fourplex</b><span class="gl-price">$26K to $41K</span><span class="gl-days">from 15 business days</span></li>
     </ul>
@@ -694,7 +697,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="ch-sum">Complete, but slow</p>
         <ul>
           <li>Often months to a permit set</li>
-          <li>Can take weeks between drawing rounds</li>
+          <li>The design can grow past what you asked for</li>
           <li>Engineering is often a separate firm and a separate bill</li>
         </ul>
       </div>
@@ -702,7 +705,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h3>Drafting service</h3>
         <p class="ch-sum">Low price, but partial</p>
         <ul>
-          <li>Floor plans, elevations, and sections</li>
+          <li>May not take on complex zoning or larger buildings</li>
           <li>Engineering and energy reports may be extra, or yours to find</li>
           <li>Some answer the city&#8217;s comments, and some leave them to you</li>
         </ul>
@@ -753,6 +756,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <summary>Where we have drawn</summary>
           <div class="more-body">
             <p>Drawing for permit in California since 2025, from a 1,800 sq ft fire rebuild in the Palisades to a six-story mixed-use building in Los Altos.</p>
+            <p>In New Jersey, I presented one home at four historic preservation commission hearings, and it was approved.</p>
           </div>
         </details>
       </div>
